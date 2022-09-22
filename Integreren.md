@@ -1,0 +1,3 @@
+Wij hebben als groep samen gewerkt op GitHub, wij hebben via GitHub allemaal de repository van Mokhtar gecloned en daarin apart gewerkt, nadat wij klaar waren met bepaalde dingen in code pushten wij het en konden wij daarna alles samen mergen. Na het mergen kwamen soms conflicts, dit komt omdat er soms meerdere mensen tegelijk in HTML bezig waren en we dat dus samen tegelijk pushten. Uiteindelijk is het eindresultaat allemaal op GitHub gekomen en hebben we doormiddel van GitHub pages de website live gezet.
+
+![image](https://user-images.githubusercontent.com/112856287/191486115-ce89840b-1db5-4b45-b270-089a095ad130.png)
